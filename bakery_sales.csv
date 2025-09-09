@@ -1,0 +1,1 @@
+"Month,Sales"  echo "January,1500"  echo "February,1650"  echo "March,1800"  echo "April,1700"  echo "May,1950"  echo "June,2100" 
